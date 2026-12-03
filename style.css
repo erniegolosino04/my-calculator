@@ -93,12 +93,25 @@ button:focus-visible {
 }
 
 .backspace {
-    background: #111111;
-    color: #22c55e;
+    background: transparent;
+    color: #ff8a70;
     font-size: 32px;
     line-height: 1;
-
+    border: 2px solid #e8664a;
     box-shadow: 0 4px 0 #000000, inset 0 0 0 1px #404040;
+}
+
+.backspace:hover {
+    background: #3a2420;
+}
+
+.backspace:active {
+    transform: scale(0.97);
+}
+
+.backspace:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
 }
 
 .wide {
@@ -111,6 +124,6 @@ button:focus-visible {
 .footer {
     margin-top: 20px;
     text-align: center;
-    font-size: 13px;
-    color: #aaaaaa;
+    font-size: 15px;
+    color: #bbb;
 }
