@@ -1,0 +1,2 @@
+# my-calculator
+Simple Calculator
